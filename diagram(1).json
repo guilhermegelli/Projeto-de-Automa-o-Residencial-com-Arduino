@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "author": "Guilherme Gelli",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 100,
+      "left": 100,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pir-motion-sensor",
+      "id": "pir1",
+      "top": -10,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -30,
+      "left": 450,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz1",
+      "top": 120,
+      "left": 450,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay1",
+      "top": 250,
+      "left": 450,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 260,
+      "left": 260,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": 120,
+      "left": 280,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+
+    [ "pir1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "pir1:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "pir1:OUT", "uno:2", "green", [ "v0" ] ],
+
+    [ "led1:A", "uno:3", "green", [ "v0" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "buzz1:1", "uno:4", "green", [ "v0" ] ],
+    [ "buzz1:2", "uno:GND.1", "black", [ "v0" ] ],
+
+    [ "relay1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "relay1:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "relay1:IN", "uno:5", "green", [ "v0" ] ],
+
+    [ "ldr1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "ldr1:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "ldr1:AO", "uno:A0", "green", [ "v0" ] ],
+
+    [ "dht1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "dht1:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "dht1:SDA", "uno:6", "green", [ "v0" ] ]
+  ]
+}
